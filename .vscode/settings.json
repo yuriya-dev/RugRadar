@@ -1,0 +1,8 @@
+{
+  "files.exclude": {
+    "PROJECT_BRIEF.md": true
+  },
+  "search.exclude": {
+    "PROJECT_BRIEF.md": true
+  }
+}
